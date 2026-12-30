@@ -146,13 +146,15 @@ to get started with spdx-python-model.
 ## Testing
 
 This repository has support for running tests against the bindings using `pytest`.
-To run the tests, first setup a virtual environment and install the development
-variant of the package in editable mode:
+To run the tests, first setup a virtual environment and install the package in
+editable mode together with the `dev` dependency group (requires pip 25.1 or
+later):
 
 ```shell
 python3 -m venv .venv
 . .venv/bin/activate
-pip install -e '.[dev]'
+python3 -m pip install --upgrade pip
+pip install -e . --group dev
 ```
 
 Then the tests can be run with:
