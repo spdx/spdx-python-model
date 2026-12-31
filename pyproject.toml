@@ -31,19 +31,19 @@ classifiers = [
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 
-[project.optional-dependencies]
-dev = [
-    "mypy >= 1.19.1",
-    "pylint >= 3.3.9",
-    "pytest >= 7.4",
-]
-
 [project.urls]
 homepage = "https://spdx.github.io/spdx-python-model/"
 repository = "https://github.com/spdx/spdx-python-model.git"
 download = "https://github.com/spdx/spdx-python-model/releases"
 documentation = "https://spdx.github.io/spdx-python-model/doc/"
 issues = "https://github.com/spdx/spdx-python-model/issues"
+
+[dependency-groups]
+dev = [
+    "mypy >= 1.19.1",
+    "pylint >= 3.3.9",
+    "pytest >= 7.4",
+]
 
 [build-system]
 requires = [
